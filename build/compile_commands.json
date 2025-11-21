@@ -1,0 +1,62 @@
+[
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe    -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\lab3_lib.dir\\src\\figure.cpp.obj -c D:\\OOP_LABS\\lab3\\src\\figure.cpp",
+  "file": "D:/OOP_LABS/lab3/src/figure.cpp",
+  "output": "CMakeFiles/lab3_lib.dir/src/figure.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe    -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\lab3_lib.dir\\src\\hexagon.cpp.obj -c D:\\OOP_LABS\\lab3\\src\\hexagon.cpp",
+  "file": "D:/OOP_LABS/lab3/src/hexagon.cpp",
+  "output": "CMakeFiles/lab3_lib.dir/src/hexagon.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe    -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\lab3_lib.dir\\src\\octagon.cpp.obj -c D:\\OOP_LABS\\lab3\\src\\octagon.cpp",
+  "file": "D:/OOP_LABS/lab3/src/octagon.cpp",
+  "output": "CMakeFiles/lab3_lib.dir/src/octagon.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe    -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\lab3_lib.dir\\src\\pentagon.cpp.obj -c D:\\OOP_LABS\\lab3\\src\\pentagon.cpp",
+  "file": "D:/OOP_LABS/lab3/src/pentagon.cpp",
+  "output": "CMakeFiles/lab3_lib.dir/src/pentagon.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe    -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\lab3_exe.dir\\main.cpp.obj -c D:\\OOP_LABS\\lab3\\main.cpp",
+  "file": "D:/OOP_LABS/lab3/main.cpp",
+  "output": "CMakeFiles/lab3_exe.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe  @CMakeFiles/tests.dir/includes_CXX.rsp  -Werror=maybe-uninitialized -g -std=gnu++20 -o CMakeFiles\\tests.dir\\test\\tests01.cpp.obj -c D:\\OOP_LABS\\lab3\\test\\tests01.cpp",
+  "file": "D:/OOP_LABS/lab3/test/tests01.cpp",
+  "output": "CMakeFiles/tests.dir/test/tests01.cpp.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build/_deps/googletest-build/googlemock",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock.dir/includes_CXX.rsp  -Werror=maybe-uninitialized -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock.dir\\src\\gmock-all.cc.obj -c D:\\OOP_LABS\\lab3\\build\\_deps\\googletest-src\\googlemock\\src\\gmock-all.cc",
+  "file": "D:/OOP_LABS/lab3/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build/_deps/googletest-build/googlemock",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe  @CMakeFiles/gmock_main.dir/includes_CXX.rsp  -Werror=maybe-uninitialized -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gmock_main.dir\\src\\gmock_main.cc.obj -c D:\\OOP_LABS\\lab3\\build\\_deps\\googletest-src\\googlemock\\src\\gmock_main.cc",
+  "file": "D:/OOP_LABS/lab3/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "output": "_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build/_deps/googletest-build/googletest",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest.dir/includes_CXX.rsp  -Werror=maybe-uninitialized -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest.dir\\src\\gtest-all.cc.obj -c D:\\OOP_LABS\\lab3\\build\\_deps\\googletest-src\\googletest\\src\\gtest-all.cc",
+  "file": "D:/OOP_LABS/lab3/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj"
+},
+{
+  "directory": "D:/OOP_LABS/lab3/build/_deps/googletest-build/googletest",
+  "command": "D:\\programms\\MSYS2\\mingw64\\bin\\g++.exe  @CMakeFiles/gtest_main.dir/includes_CXX.rsp  -Werror=maybe-uninitialized -g -std=c++20 -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=0 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles\\gtest_main.dir\\src\\gtest_main.cc.obj -c D:\\OOP_LABS\\lab3\\build\\_deps\\googletest-src\\googletest\\src\\gtest_main.cc",
+  "file": "D:/OOP_LABS/lab3/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "output": "_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj"
+}
+]
